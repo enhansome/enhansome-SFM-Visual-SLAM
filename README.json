@@ -1270,7 +1270,7 @@
                     "open_issues": 293,
                     "owner": "HKUST-Aerial-Robotics",
                     "repo": "VINS-Mono",
-                    "stars": 6086,
+                    "stars": 6087,
                     "topics": [
                       "state-estimation",
                       "vins",
@@ -1741,7 +1741,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:59:48.218Z",
+    "last_updated": "2026-11-29T13:25:00.204Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
