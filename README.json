@@ -171,7 +171,7 @@
                 "open_issues": 0,
                 "owner": "berndpfrommer",
                 "repo": "tagslam",
-                "stars": 377,
+                "stars": 378,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:39:43.735Z"
@@ -1041,7 +1041,7 @@
                 "open_issues": 187,
                 "owner": "TixiaoShan",
                 "repo": "LIO-SAM",
-                "stars": 4992,
+                "stars": 4993,
                 "topics": [
                   "3d-mapping",
                   "lidar-inertial",
@@ -1270,7 +1270,7 @@
                     "open_issues": 293,
                     "owner": "HKUST-Aerial-Robotics",
                     "repo": "VINS-Mono",
-                    "stars": 6091,
+                    "stars": 6092,
                     "topics": [
                       "state-estimation",
                       "vins",
@@ -1721,7 +1721,7 @@
                     "open_issues": 22,
                     "owner": "mit-aera",
                     "repo": "FlightGoggles",
-                    "stars": 444,
+                    "stars": 445,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:39:43.735Z"
@@ -1741,7 +1741,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:39:53.267Z",
+    "last_updated": "2026-12-03T03:50:18.688Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
